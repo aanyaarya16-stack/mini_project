@@ -4,9 +4,9 @@
 **Memory Match: A Console-Based Card Matching Game in C**
 
 ## Team members
-- Member 1: [Name] – [Roll Number]
-- Member 2: [Name] – [Roll Number]
-- Member 3: [Name] – [Roll Number]
+- Member 1: [Aanya] - [26CSU273]
+- Member 2: [Ishita] – [26CSU265]
+
 
 > Replace the sample member slots above with your actual team details.
 
